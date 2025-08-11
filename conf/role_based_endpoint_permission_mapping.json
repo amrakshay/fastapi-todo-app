@@ -1,0 +1,6 @@
+[
+  {
+    "url_endpoint_pattern": "/api/healthcheck.*",
+    "isExclude": true
+  }
+]
